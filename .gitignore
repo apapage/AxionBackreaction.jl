@@ -1,0 +1,8 @@
+Manifest.toml
+Manifest-v*.toml
+examples/output/
+.ipynb_checkpoints/
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+.DS_Store

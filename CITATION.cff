@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the papers listed under references."
+title: "AxionBackreaction.jl: mode-by-mode simulations of strong gauge-field backreaction in axion inflation"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/apapage/AxionBackreaction.jl"
+url: "https://github.com/apapage/AxionBackreaction.jl"
+authors:
+  - family-names: "Papageorgiou"
+    given-names: "Alexandros"
+    email: "papageorgiou.hep@gmail.com"
+    affiliation: "Karlsruhe Institute of Technology (KIT)"
+    orcid: "https://orcid.org/0000-0002-2736-3026"
+keywords:
+  - axion inflation
+  - gauge field production
+  - strong backreaction
+  - cosmology
+  - Julia
+references:
+  - type: article
+    title: "A flashing beacon in axion inflation: recurring bursts of gravitational waves in the strong backreaction regime"
+    authors:
+      - family-names: "Garcia-Bellido"
+        given-names: "Juan"
+      - family-names: "Papageorgiou"
+        given-names: "Alexandros"
+      - family-names: "Peloso"
+        given-names: "Marco"
+      - family-names: "Sorbo"
+        given-names: "Lorenzo"
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2303.13425"
+    url: "https://arxiv.org/abs/2303.13425"
+  - type: article
+    title: "Axion inflation: perturbative control in the strong backreaction regime"
+    authors:
+      - family-names: "Domcke"
+        given-names: "Valerie"
+      - family-names: "Papageorgiou"
+        given-names: "Alexandros"
+      - family-names: "Peloso"
+        given-names: "Marco"
+      - family-names: "Sandner"
+        given-names: "Stefan"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2608.02498"
+    url: "https://arxiv.org/abs/2608.02498"

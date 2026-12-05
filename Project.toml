@@ -1,0 +1,23 @@
+name = "AxionBackreaction"
+uuid = "c2ed9a63-aa0a-4284-8409-5a0a52246e25"
+authors = ["Alexandros Papageorgiou <papageorgiou.hep@gmail.com>"]
+version = "1.0.0"
+
+[deps]
+OrdinaryDiffEq = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+
+[compat]
+OrdinaryDiffEq = "6, 7"
+Printf = "1"
+SciMLBase = "2, 3"
+TOML = "1"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]

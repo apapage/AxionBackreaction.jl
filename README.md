@@ -16,12 +16,12 @@ and makes inflation last ≈ 3 e-folds longer than it would without the gauge fi
 
 ## Model
 
-$$
+```math
 \mathcal{L} = -\tfrac12(\partial\phi)^2 - V(\phi) - \tfrac14 F_{\mu\nu}F^{\mu\nu}
  - \frac{\alpha}{4f}\,\phi\,F_{\mu\nu}\tilde F^{\mu\nu},
 \qquad
 \xi \equiv \frac{\alpha\dot\phi}{2fH}.
-$$
+```
 
 Units are reduced-Planck units, $M_P = 1$. The time variable is the number of e-folds $N$, with
 $a(N{=}0) = 1$. The code solves the following system, where $' = d/dN$:
@@ -30,30 +30,30 @@ $a(N{=}0) = 1$. The code solves the following system, where $' = d/dN$:
   constraint, so $\rho_A = 3H^2 - \tfrac12H^2\phi'^2 - V$ obeys the correct energy balance
   automatically:
 
-$$
+```math
 \phi'' = -(3-\epsilon_H)\,\phi' - \frac{V'(\phi)}{H^2} + \frac{\alpha}{f}\frac{\langle \mathbf E\cdot\mathbf B\rangle}{H^2},
 \qquad
 H' = -\epsilon_H H,
 \qquad
 \epsilon_H = 2 - \frac{2V}{3H^2} + \frac{\phi'^2}{6}.
-$$
+```
 
 * **Gauge modes.** Only the helicity amplified at the start (sign ξ) is evolved; the code warns if ξ changes sign. The vacuum phase is
   factored out, $A(\tau,k) = e^{-ik\tau}B(N)/\sqrt{2k}$, which removes the fast
   sub-horizon oscillation. With $x = k/(aH)$:
 
-$$
+```math
 B'' = (\epsilon_H - 1)\,B' + 2ix\,B' + 2|\xi| x\,B .
-$$
+```
 
 * **Backreaction.** The source is summed over modes on a uniform grid in $\ln k$. Only
-  modes that have entered the tachyonic band, $x < 2\xi$, are included (renormalisation by
+  modes that have entered the tachyonic band, $x < 2|\xi|$, are included (renormalisation by
   cut-off):
 
-$$
+```math
 \frac{\alpha}{f}\frac{\langle\mathbf E\cdot\mathbf B\rangle}{H^2}
  = -\,\mathrm{sgn}(\xi)\,\frac{\alpha}{f}\frac{H^2}{4\pi^2}\sum_j \Delta\ln k\; x_j^3\,\mathrm{Re}\big(\bar B_j B_j'\big).
-$$
+```
 
 * **Mode activation.** A mode is integrated from $x = \kappa\max(|\xi|,1)$ (`activation_factor`
   $\kappa = 100$ by default). Up to that point it sits in the Bunch–Davies vacuum. It is

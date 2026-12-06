@@ -82,7 +82,8 @@ using AxionBackreaction
 
 potential = QuadraticPotential(6e-6)                         # V = m²φ²/2, m in M_P
 model     = AxionU1Model(α = 20.0, f = 1.0, potential = potential)
-φ_in      = slowroll_initial_field(potential, 60)            # 60 e-folds without backreaction
+φ_in      = -slowroll_initial_field(potential, 60)           # 60 e-folds without backreaction;
+                                                             # starting at φ < 0 gives φ̇ > 0, so ξ > 0
 
 sol = run_simulation(model; φ_in)
 

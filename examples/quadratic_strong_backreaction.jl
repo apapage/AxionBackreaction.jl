@@ -28,7 +28,9 @@ N_e = 60                        # e-folds of slow roll *without* backreaction
 
 potential = QuadraticPotential(m)
 model = AxionU1Model(; α, f, potential)
-φ_in = slowroll_initial_field(potential, N_e)
+# Start at negative φ, so the inflaton rolls towards φ = 0 with φ̇ > 0 and, for α > 0,
+# ξ = α φ̇ / (2 f H) > 0. (V is symmetric: φ → -φ only flips the sign of ξ.)
+φ_in = -slowroll_initial_field(potential, N_e)
 
 # ---------------------------------------------------------------------------------------
 # Run (≈10 s on a laptop after compilation)
@@ -50,7 +52,7 @@ println("Background written to $csv (parameters in background_parameters.toml)")
 plt = plot(sol.N, sol.xi;
            xlabel = "e-folds  N", ylabel = "ξ",
            title = "Quadratic axion inflation, α/f = $(α / f) M_P⁻¹, m = $m M_P",
-           label = "ξ = α φ̇ / (2 f H)", lw = 1.5, legend = :bottomleft,
+           label = "ξ = α φ̇ / (2 f H)", lw = 1.5, legend = :topleft,
            size = (800, 450), dpi = 200, framestyle = :box)
 isnan(sol.N_end) || vline!(plt, [sol.N_end]; ls = :dash, color = :gray,
                            label = "end of inflation (ε_H = 1)")

@@ -4,6 +4,7 @@ title: "AxionBackreaction.jl: mode-by-mode simulations of strong gauge-field bac
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
+doi: "10.5281/zenodo.24893932"
 repository-code: "https://github.com/apapage/AxionBackreaction.jl"
 url: "https://github.com/apapage/AxionBackreaction.jl"
 authors:

@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/apapage/AxionBackreaction.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/apapage/AxionBackreaction.jl/actions/workflows/CI.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24893932.svg)](https://doi.org/10.5281/zenodo.24893932)
 
 A Julia package for **mode-by-mode simulations of axion inflation coupled to a U(1) gauge field**,
 including the full backreaction of the produced gauge field on the inflaton and on the
@@ -161,8 +162,14 @@ Convergence for the strong-backreaction benchmark (relative error in ξ, maximum
 
 ## Citing
 
-If you use this code, please cite the software (GitHub's "Cite this repository" button, or
-[`CITATION.cff`](CITATION.cff)) together with the paper in which it was developed:
+If you use this code, please cite the software,
+
+* A. Papageorgiou, *AxionBackreaction.jl: mode-by-mode simulations of strong gauge-field
+  backreaction in axion inflation*, Zenodo,
+  [doi:10.5281/zenodo.24893932](https://doi.org/10.5281/zenodo.24893932)
+
+(see also GitHub's "Cite this repository" button or [`CITATION.cff`](CITATION.cff)), together
+with the paper in which it was developed:
 
 * J. Garcia-Bellido, A. Papageorgiou, M. Peloso, L. Sorbo,
   *A flashing beacon in axion inflation: recurring bursts of gravitational waves in the strong

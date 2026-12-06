@@ -162,17 +162,14 @@ Convergence for the strong-backreaction benchmark (relative error in ξ, maximum
 ## Citing
 
 If you use this code, please cite the software (GitHub's "Cite this repository" button, or
-[`CITATION.cff`](CITATION.cff)) together with the papers in which it was developed and used:
+[`CITATION.cff`](CITATION.cff)) together with the paper in which it was developed:
 
 * J. Garcia-Bellido, A. Papageorgiou, M. Peloso, L. Sorbo,
   *A flashing beacon in axion inflation: recurring bursts of gravitational waves in the strong
   backreaction regime*, [arXiv:2303.13425](https://arxiv.org/abs/2303.13425).
-* V. Domcke, A. Papageorgiou, M. Peloso, S. Sandner,
-  *Axion inflation: perturbative control in the strong backreaction regime*,
-  [arXiv:2608.02498](https://arxiv.org/abs/2608.02498).
 
 The package computes the homogeneous backreaction of the gauge field on the inflaton, as in
-these works.
+this work.
 
 ## Author
 

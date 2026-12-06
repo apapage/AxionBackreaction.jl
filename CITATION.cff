@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below, together with the papers listed under references."
+message: "If you use this software, please cite it as below, together with the paper listed under references."
 title: "AxionBackreaction.jl: mode-by-mode simulations of strong gauge-field backreaction in axion inflation"
 version: 1.0.0
 date-released: 2026-12-05
@@ -35,19 +35,3 @@ references:
       - type: other
         value: "arXiv:2303.13425"
     url: "https://arxiv.org/abs/2303.13425"
-  - type: article
-    title: "Axion inflation: perturbative control in the strong backreaction regime"
-    authors:
-      - family-names: "Domcke"
-        given-names: "Valerie"
-      - family-names: "Papageorgiou"
-        given-names: "Alexandros"
-      - family-names: "Peloso"
-        given-names: "Marco"
-      - family-names: "Sandner"
-        given-names: "Stefan"
-    year: 2026
-    identifiers:
-      - type: other
-        value: "arXiv:2608.02498"
-    url: "https://arxiv.org/abs/2608.02498"
